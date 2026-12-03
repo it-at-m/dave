@@ -2,7 +2,7 @@
 
 ## [Sprint 20] 2026-11-25 - 2026-12-16
 
-* ... ([FV-xxx]())
+* Neuer Suchdialog für die Ablöse von ElasticSearch implementiert ([FV-629](https://jira.muenchen.de/browse/FV-629))
 
 ## [Sprint 19] 2026-11-04 - 2026-11-25
 
