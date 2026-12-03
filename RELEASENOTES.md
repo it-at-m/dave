@@ -3,6 +3,7 @@
 ## [Sprint 20] 2026-11-25 - 2026-12-16
 
 * Neuer Suchdialog für die Ablöse von ElasticSearch implementiert ([FV-629](https://jira.muenchen.de/browse/FV-629))
+* Das Auswählen der Spitzenstunde im Filtermenü funktioniert nun korrekt, ohne dass auf Tageswert gesprungen wird ([FV-736](https://jira.muenchen.de/browse/FV-736))
 
 ## [Sprint 19] 2026-11-04 - 2026-11-25
 
