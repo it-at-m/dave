@@ -7,6 +7,8 @@
 * Bugfix: Fehler im Code, welche durch die OpenAPI-Umstellung entstanden sind, wurden behoben ([FV-727](https://jira.muenchen.de/browse/FV-727))
 * Die Silbentrennung der Straßennamen wurde durch Hinzufügen weiterer Signalwörter verbessert ([FV-738](https://jira.muenchen.de/browse/FV-738))
 * Ablöse ElasticSearch als primäre Datenhaltung (Aufbau) ([FV-447](https://jira.muenchen.de/browse/FV-447))
+* Bugfix: Die Darstellung von SV% und GV% in der Listenausgabe bei ganzzahligen Werten ist wieder mit Nachkommastelle. ([FV-742](https://jira.muenchen.de/browse/FV-742))
+* Bugfix: DP Belastungsplan Legende: Unter RAD (KI-Hochrechnung) wird wieder der korrekte Wert angezeigt. ([FV-743](https://jira.muenchen.de/browse/FV-743))
 
 
 ## [Sprint 19] 2026-11-04 - 2026-11-25
