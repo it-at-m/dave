@@ -1,142 +1,81 @@
-<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.5 Chrome/134.0.6998.205 Electron/35.3.0 Safari/537.36" version="27.0.5">
-  <diagram name="Seite-1" id="bGcENvx-rqWKhTurmv1m">
-    <mxGraphModel dx="1042" dy="770" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+<mxfile host="app.diagrams.net">
+  <diagram name="Cronjob Messstellen" id="cron-messstellen">
+    <mxGraphModel dx="2280" dy="1820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2280" pageHeight="1820" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-4" value="Backend" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;rounded=1;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="1" vertex="1">
-          <mxGeometry x="670" y="80" width="100" height="880" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-5" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="ue7t5pKXN6XHKBtUqyQd-4" vertex="1">
-          <mxGeometry x="45" y="80" width="10" height="710" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-149" value="" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" parent="ue7t5pKXN6XHKBtUqyQd-4" vertex="1">
-          <mxGeometry x="36" y="840" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-7" value="Messwert-Interation" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;rounded=1;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="1" vertex="1">
-          <mxGeometry x="950" y="80" width="100" height="880" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-150" value="" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" parent="ue7t5pKXN6XHKBtUqyQd-7" vertex="1">
-          <mxGeometry x="35" y="840" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="OTIhska1MJh9wsHejd_R-1" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="ue7t5pKXN6XHKBtUqyQd-7" vertex="1">
-          <mxGeometry x="45" y="80" width="10" height="90" as="geometry" />
-        </mxCell>
-        <mxCell id="OTIhska1MJh9wsHejd_R-4" value="loop" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" parent="ue7t5pKXN6XHKBtUqyQd-7" vertex="1">
-          <mxGeometry x="-400" y="180" width="488.75" height="580" as="geometry" />
-        </mxCell>
-        <mxCell id="OTIhska1MJh9wsHejd_R-5" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" parent="ue7t5pKXN6XHKBtUqyQd-7" vertex="1">
-          <mxGeometry x="-380" y="260" width="450" height="480" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-141" value="Aufbereitung zur Darstellung&lt;div&gt;im Gangliniendiagramm&lt;/div&gt;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" parent="ue7t5pKXN6XHKBtUqyQd-7" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-224" y="310" as="sourcePoint" />
-            <Array as="points">
-              <mxPoint x="-194" y="310" />
-              <mxPoint x="-194" y="340" />
-            </Array>
-            <mxPoint x="-224" y="340" as="targetPoint" />
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="4cLMA0_kM-lcoHu_N5Rg-8" value="" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.997;exitY=0.705;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="ue7t5pKXN6XHKBtUqyQd-7">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="68.65000000000009" y="616.7" as="sourcePoint" />
-            <mxPoint x="-380" y="616" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="4cLMA0_kM-lcoHu_N5Rg-17" value="[Iteration über alle geladenen Messstellen]" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="ue7t5pKXN6XHKBtUqyQd-7">
-          <mxGeometry x="-200" y="190" width="240" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="OTIhska1MJh9wsHejd_R-2" value="Lade Messstellen" style="html=1;verticalAlign=bottom;endArrow=block;entryX=0;entryY=0;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;" parent="1" edge="1">
-          <mxGeometry y="3" relative="1" as="geometry">
-            <mxPoint x="727" y="183.00000000000003" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="996" y="183.00000000000003" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="OTIhska1MJh9wsHejd_R-3" value="Messstellen" style="html=1;verticalAlign=bottom;endArrow=block;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;exitX=0.925;exitY=0.55;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;" parent="1" edge="1">
-          <mxGeometry x="-0.0014" relative="1" as="geometry">
-            <mxPoint x="995.25" y="225.97" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="725" y="225.97" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-134" value="[Messstelle bereits vorhanden]" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="732" y="353" width="210" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="OTIhska1MJh9wsHejd_R-31" value="NoSQL-&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Datenbank&lt;/span&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;rounded=1;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="1" vertex="1">
-          <mxGeometry x="1191" y="80" width="100" height="880" as="geometry" />
-        </mxCell>
-        <mxCell id="OTIhska1MJh9wsHejd_R-32" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="OTIhska1MJh9wsHejd_R-31" vertex="1">
-          <mxGeometry x="45" y="360" width="10" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="OTIhska1MJh9wsHejd_R-34" value="" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" parent="OTIhska1MJh9wsHejd_R-31" vertex="1">
-          <mxGeometry x="36" y="840" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="OTIhska1MJh9wsHejd_R-36" value="Aktualisiere Messstelle" style="html=1;verticalAlign=bottom;endArrow=block;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;" parent="1" edge="1">
-          <mxGeometry x="-0.5184" relative="1" as="geometry">
-            <mxPoint x="726" y="450" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="1241" y="450" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="OTIhska1MJh9wsHejd_R-39" value="Aktualisierte Messstelle" style="html=1;verticalAlign=bottom;endArrow=none;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;startArrow=block;startFill=1;dashed=1;" parent="1" edge="1">
-          <mxGeometry x="-0.5184" relative="1" as="geometry">
-            <mxPoint x="726" y="491" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="1241" y="491" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="OTIhska1MJh9wsHejd_R-41" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" parent="1" vertex="1">
-          <mxGeometry x="620" y="510" width="370" height="170" as="geometry" />
-        </mxCell>
-        <mxCell id="4cLMA0_kM-lcoHu_N5Rg-1" value="[Status neu != Status alt]" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="740" y="530" width="210" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="4cLMA0_kM-lcoHu_N5Rg-2" value="Mailserver" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;rounded=1;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" vertex="1" parent="1">
-          <mxGeometry x="1430" y="80" width="100" height="880" as="geometry" />
-        </mxCell>
-        <mxCell id="4cLMA0_kM-lcoHu_N5Rg-3" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" vertex="1" parent="4cLMA0_kM-lcoHu_N5Rg-2">
-          <mxGeometry x="46" y="510" width="10" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="4cLMA0_kM-lcoHu_N5Rg-5" value="" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" vertex="1" parent="4cLMA0_kM-lcoHu_N5Rg-2">
-          <mxGeometry x="36" y="840" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="4cLMA0_kM-lcoHu_N5Rg-6" value="Versand Benachrichtgungsmail" style="html=1;verticalAlign=bottom;endArrow=block;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;" edge="1" parent="1" target="4cLMA0_kM-lcoHu_N5Rg-2">
-          <mxGeometry x="-0.6443" relative="1" as="geometry">
-            <mxPoint x="726" y="600" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="1241" y="600" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="4cLMA0_kM-lcoHu_N5Rg-9" value="[Messstelle noch nicht vorhanden]" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="750" y="703" width="210" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="4cLMA0_kM-lcoHu_N5Rg-12" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" vertex="1" parent="1">
-          <mxGeometry x="1236" y="747" width="10" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="4cLMA0_kM-lcoHu_N5Rg-13" value="Lege Messstelle an" style="html=1;verticalAlign=bottom;endArrow=block;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;" edge="1" parent="1">
-          <mxGeometry x="-0.5184" relative="1" as="geometry">
-            <mxPoint x="726" y="757" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="1241" y="757" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="4cLMA0_kM-lcoHu_N5Rg-14" value="Angelegte Messstelle" style="html=1;verticalAlign=bottom;endArrow=none;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;startArrow=block;startFill=1;dashed=1;" edge="1" parent="1">
-          <mxGeometry x="-0.5184" relative="1" as="geometry">
-            <mxPoint x="726" y="798" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="1241" y="798" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="4cLMA0_kM-lcoHu_N5Rg-16" value="" style="html=1;verticalAlign=bottom;endArrow=none;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;startArrow=block;startFill=1;dashed=1;" edge="1" parent="1" target="4cLMA0_kM-lcoHu_N5Rg-2">
-          <mxGeometry x="-0.5184" relative="1" as="geometry">
-            <mxPoint x="726" y="640" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="1241" y="640" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
+        <mxCell id="loop" value="loop" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;strokeColor=#555555;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="55" y="630" width="2190" height="1080" as="geometry" /></mxCell>
+        <mxCell id="alt" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;strokeColor=#777777;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="70" y="775" width="2155" height="625" as="geometry" /></mxCell>
+        <mxCell id="opt" value="opt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;strokeColor=#777777;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="70" y="1430" width="2155" height="250" as="geometry" /></mxCell>
+        <mxCell id="backend" value="DAVe-Backend / Cronjob" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="20" y="40" width="200" height="45" as="geometry" /></mxCell>
+        <mxCell id="postgres" value="PostgreSQL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="300" y="40" width="160" height="45" as="geometry" /></mxCell>
+        <mxCell id="eai" value="Geodaten-EAI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="570" y="40" width="160" height="45" as="geometry" /></mxCell>
+        <mxCell id="arcgis" value="ArcGIS FeatureServer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="830" y="40" width="180" height="45" as="geometry" /></mxCell>
+        <mxCell id="elastic" value="Elasticsearch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="1140" y="40" width="160" height="45" as="geometry" /></mxCell>
+        <mxCell id="storage" value="Document Storage" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="1460" y="40" width="180" height="45" as="geometry" /></mxCell>
+        <mxCell id="s3" value="S3-Speicher" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="1770" y="40" width="160" height="45" as="geometry" /></mxCell>
+        <mxCell id="mail" value="Mailserver" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="2070" y="40" width="160" height="45" as="geometry" /></mxCell>
+        <mxCell id="life-backend" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="85" as="sourcePoint" /><mxPoint x="120" y="1760" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="life-postgres" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="380" y="85" as="sourcePoint" /><mxPoint x="380" y="1760" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="life-eai" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="85" as="sourcePoint" /><mxPoint x="650" y="1760" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="life-arcgis" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="920" y="85" as="sourcePoint" /><mxPoint x="920" y="1760" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="life-elastic" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1220" y="85" as="sourcePoint" /><mxPoint x="1220" y="1760" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="life-storage" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1550" y="85" as="sourcePoint" /><mxPoint x="1550" y="1760" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="life-s3" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1850" y="85" as="sourcePoint" /><mxPoint x="1850" y="1760" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="life-mail" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="2150" y="85" as="sourcePoint" /><mxPoint x="2150" y="1760" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="trigger" value="[Cron: dave.messstelle.cron; nur erlaubte Profile]" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=none;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="130" y="100" width="380" height="25" as="geometry" /></mxCell>
+        <mxCell id="lock-label" value="ShedLock für loadMessstellenCron erwerben" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="130" y="126" width="240" height="30" as="geometry" /></mxCell>
+        <mxCell id="lock" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="165" as="sourcePoint" /><mxPoint x="380" y="165" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="lock-response-label" value="[Lock erworben]" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="155" y="180" width="190" height="25" as="geometry" /></mxCell>
+        <mxCell id="lock-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="380" y="210" as="sourcePoint" /><mxPoint x="120" y="210" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="eai-request-label" value="GET /messstelle: relevante Messstellen laden" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="215" y="230" width="340" height="25" as="geometry" /></mxCell>
+        <mxCell id="eai-request" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="265" as="sourcePoint" /><mxPoint x="650" y="265" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="arc1-label" value="Messstellen abfragen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="660" y="280" width="250" height="25" as="geometry" /></mxCell>
+        <mxCell id="arc1" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="310" as="sourcePoint" /><mxPoint x="920" y="310" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="arc1-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="920" y="345" as="sourcePoint" /><mxPoint x="650" y="345" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="arc2-label" value="Messquerschnitte anhand der Messstellen-IDs abfragen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="660" y="350" width="250" height="35" as="geometry" /></mxCell>
+        <mxCell id="arc2" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="390" as="sourcePoint" /><mxPoint x="920" y="390" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="arc2-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="920" y="425" as="sourcePoint" /><mxPoint x="650" y="425" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="arc3-label" value="Messfähigkeiten anhand der Messstellen-IDs abfragen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="660" y="430" width="250" height="35" as="geometry" /></mxCell>
+        <mxCell id="arc3" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="470" as="sourcePoint" /><mxPoint x="920" y="470" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="arc3-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="920" y="505" as="sourcePoint" /><mxPoint x="650" y="505" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="group" value="Messquerschnitte und Messfähigkeiten den Messstellen zuordnen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="665" y="515" width="470" height="30" as="geometry" /></mxCell>
+        <mxCell id="eai-response-label" value="Messstellen mit Messquerschnitten und Messfähigkeiten" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="180" y="552" width="410" height="25" as="geometry" /></mxCell>
+        <mxCell id="eai-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="590" as="sourcePoint" /><mxPoint x="120" y="590" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="loop-label" value="[je geladener Messstelle; Verarbeitung parallel]" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="135" y="635" width="500" height="25" as="geometry" /></mxCell>
+        <mxCell id="find-label" value="Messstelle anhand der fachlichen Mst-ID suchen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="455" y="665" width="430" height="25" as="geometry" /></mxCell>
+        <mxCell id="find" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="700" as="sourcePoint" /><mxPoint x="1220" y="700" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="find-response-label" value="Vorhandene Messstelle oder kein Treffer" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="470" y="715" width="400" height="25" as="geometry" /></mxCell>
+        <mxCell id="find-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1220" y="750" as="sourcePoint" /><mxPoint x="120" y="750" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="existing-label" value="[Messstelle vorhanden]" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="145" y="780" width="240" height="25" as="geometry" /></mxCell>
+        <mxCell id="storage-label" value="GET /lageplan/exists?mstId=…" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="650" y="815" width="370" height="25" as="geometry" /></mxCell>
+        <mxCell id="storage-request" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="850" as="sourcePoint" /><mxPoint x="1550" y="850" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="s3-label" value="Dateimetadaten im Lageplan-Ordner lesen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="1560" y="865" width="280" height="30" as="geometry" /></mxCell>
+        <mxCell id="s3-request" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1550" y="905" as="sourcePoint" /><mxPoint x="1850" y="905" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="s3-response-label" value="Dateimetadaten" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="1600" y="920" width="200" height="25" as="geometry" /></mxCell>
+        <mxCell id="s3-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1850" y="955" as="sourcePoint" /><mxPoint x="1550" y="955" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="storage-response-label" value="Lageplan vorhanden: true / false" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="635" y="970" width="400" height="25" as="geometry" /></mxCell>
+        <mxCell id="storage-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1550" y="1005" as="sourcePoint" /><mxPoint x="120" y="1005" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="update-note" value="Attribute und Messquerschnitte aktualisieren; Fehler bei Lageplanprüfung protokollieren und fortfahren" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="135" y="1015" width="950" height="30" as="geometry" /></mxCell>
+        <mxCell id="update-label" value="Suchvorschläge aktualisieren und Messstelle speichern; nur Messquerschnitte mit Detektoren" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="250" y="1055" width="840" height="30" as="geometry" /></mxCell>
+        <mxCell id="update" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="1095" as="sourcePoint" /><mxPoint x="1220" y="1095" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="update-response-label" value="Gespeicherte Messstelle; Status alt / neu vergleichen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="420" y="1110" width="500" height="25" as="geometry" /></mxCell>
+        <mxCell id="update-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1220" y="1145" as="sourcePoint" /><mxPoint x="120" y="1145" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="alt-separator" style="endArrow=none;dashed=1;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="70" y="1180" as="sourcePoint" /><mxPoint x="2225" y="1180" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="new-label" value="[Messstelle nicht vorhanden]" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="145" y="1190" width="300" height="25" as="geometry" /></mxCell>
+        <mxCell id="new-note" value="Neue Messstelle aus den gelieferten Daten erzeugen und bereinigen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="135" y="1230" width="680" height="30" as="geometry" /></mxCell>
+        <mxCell id="create-label" value="Suchvorschläge anlegen und Messstelle speichern; nur Messquerschnitte mit Detektoren" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="250" y="1270" width="840" height="30" as="geometry" /></mxCell>
+        <mxCell id="create" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="1310" as="sourcePoint" /><mxPoint x="1220" y="1310" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="create-response-label" value="Gespeicherte neue Messstelle" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="480" y="1325" width="380" height="25" as="geometry" /></mxCell>
+        <mxCell id="create-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1220" y="1360" as="sourcePoint" /><mxPoint x="120" y="1360" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="notify-label" value="[Neuanlage oder Statusänderung]" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="145" y="1435" width="420" height="25" as="geometry" /></mxCell>
+        <mxCell id="recipients-label" value="E-Mail-Empfänger laden" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="140" y="1455" width="220" height="25" as="geometry" /></mxCell>
+        <mxCell id="recipients" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="1485" as="sourcePoint" /><mxPoint x="380" y="1485" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="recipients-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="380" y="1525" as="sourcePoint" /><mxPoint x="120" y="1525" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="mail-label" value="Benachrichtigung über Neuanlage bzw. Statusänderung senden" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="830" y="1540" width="610" height="25" as="geometry" /></mxCell>
+        <mxCell id="mail-request" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="1575" as="sourcePoint" /><mxPoint x="2150" y="1575" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="mail-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="2150" y="1620" as="sourcePoint" /><mxPoint x="120" y="1620" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="mail-error" value="Fehler beim E-Mail-Versand werden protokolliert." style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="135" y="1635" width="520" height="25" as="geometry" /></mxCell>
       </root>
     </mxGraphModel>
   </diagram>
