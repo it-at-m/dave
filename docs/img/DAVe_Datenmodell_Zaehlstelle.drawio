@@ -1,232 +1,50 @@
-<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.5 Chrome/134.0.6998.205 Electron/35.3.0 Safari/537.36" version="27.0.5">
-  <diagram name="Seite-1" id="N36VcjKMMwFkkNx0RKo7">
-    <mxGraphModel dx="2935" dy="1939" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+<mxfile host="app.diagrams.net">
+  <diagram name="Datenmodell Zählstellen" id="datenmodell-zaehlstellen">
+    <mxGraphModel dx="1800" dy="1180" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1180" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-1" value="Zählung" style="swimlane;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-590" y="-500" width="200" height="440" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-2" value="id&lt;div&gt;datum&lt;/div&gt;&lt;div&gt;jahr&lt;/div&gt;&lt;div&gt;monat&lt;/div&gt;&lt;div&gt;jahreszeit&lt;/div&gt;&lt;div&gt;zaehlart&lt;/div&gt;&lt;div&gt;punkt&lt;/div&gt;&lt;div&gt;tagesTyp&lt;/div&gt;&lt;div&gt;projektNummer&lt;/div&gt;&lt;div&gt;projektName&lt;/div&gt;&lt;div&gt;kreuzungsname&lt;/div&gt;&lt;div&gt;sonderzaehlung&lt;/div&gt;&lt;div&gt;kreisverkehr&lt;/div&gt;&lt;div&gt;kategorien&lt;/div&gt;&lt;div&gt;status&lt;/div&gt;&lt;div&gt;zaehlsituation&lt;/div&gt;&lt;div&gt;zaehlsituationErweitert&lt;/div&gt;&lt;div&gt;zaehlIntervall&lt;/div&gt;&lt;div&gt;wetter&lt;/div&gt;&lt;div&gt;zaehldauer&lt;/div&gt;&lt;div&gt;quelle&lt;/div&gt;&lt;div&gt;kommentar&lt;/div&gt;&lt;div&gt;schulZeiten&lt;/div&gt;&lt;div&gt;pkwEinheit&lt;/div&gt;&lt;div&gt;geographie&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="efeF_H4L_HtGoBBRh3R4-1" vertex="1">
-          <mxGeometry x="10" y="30" width="140" height="390" as="geometry" />
-        </mxCell>
-        <mxCell id="-IrA9vv3F8_FEnl5rA1k-8" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="efeF_H4L_HtGoBBRh3R4-1" vertex="1">
-          <mxGeometry x="98" y="441" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;startFill=0;endArrow=none;endFill=0;" parent="1" source="efeF_H4L_HtGoBBRh3R4-4" target="efeF_H4L_HtGoBBRh3R4-1" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-4" value="Zählstelle" style="swimlane;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-883" y="-425" width="205" height="260" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-5" value="&lt;div&gt;*id&lt;/div&gt;&lt;div&gt;*Zählstellennummer&lt;/div&gt;&lt;div&gt;stadtbezirk&lt;/div&gt;&lt;div&gt;stadtbezirkNummer&lt;/div&gt;&lt;div&gt;kommentar&lt;/div&gt;&lt;div&gt;punkt&lt;/div&gt;&lt;div&gt;letzteZaehlungMonatNummer&lt;/div&gt;&lt;div&gt;letzteZaehlungMonat&lt;/div&gt;&lt;div&gt;letzteZaehlungJahr&lt;/div&gt;&lt;div&gt;grundLetzteZaehlung&lt;/div&gt;&lt;div&gt;suchwoerter&lt;/div&gt;&lt;div&gt;customSuchwoerter&lt;/div&gt;&lt;div&gt;sichtbarDatenportal&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="efeF_H4L_HtGoBBRh3R4-4" vertex="1">
-          <mxGeometry x="10" y="27" width="180" height="200" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" parent="1" source="efeF_H4L_HtGoBBRh3R4-1" target="efeF_H4L_HtGoBBRh3R4-14" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="-440" y="40" />
-              <mxPoint x="-660" y="40" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="JL8cYSHzDhx7qziYkuPt-5" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-560" y="120" as="sourcePoint" />
-            <mxPoint x="-590" y="-150" as="targetPoint" />
-            <Array as="points" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-8" value="Knotenarm" style="swimlane;whiteSpace=wrap;html=1;startSize=23;" parent="1" vertex="1">
-          <mxGeometry x="-1040" y="-143" width="200" height="100" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-9" value="&lt;div&gt;*nummer&lt;/div&gt;&lt;div&gt;Strassenname&lt;/div&gt;&lt;div&gt;filename&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="efeF_H4L_HtGoBBRh3R4-8" vertex="1">
-          <mxGeometry x="12" y="30" width="100" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-10" value="Zeitintervall" style="swimlane;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-1050" y="470" width="280" height="460" as="geometry">
-            <mxRectangle x="-480" y="60" width="100" height="30" as="alternateBounds" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-11" value="zaehlungId&lt;div&gt;fahrbeziehungId&lt;/div&gt;&lt;div&gt;startUhrzeit&lt;/div&gt;&lt;div&gt;endeUhrzeit&lt;/div&gt;&lt;div&gt;sortingIndex&lt;/div&gt;&lt;div&gt;pkw&lt;/div&gt;&lt;div&gt;lkw&lt;/div&gt;&lt;div&gt;lastzuege&lt;/div&gt;&lt;div&gt;busse&lt;/div&gt;&lt;div&gt;kraftraeder&lt;/div&gt;&lt;div&gt;fahrradfahrer&lt;/div&gt;&lt;div&gt;fussgaenger&lt;/div&gt;&lt;div&gt;type&lt;/div&gt;&lt;div&gt;hochrechnung_faktorkfz&lt;/div&gt;&lt;div&gt;hochrechnung_faktorsv&lt;/div&gt;&lt;div&gt;hochrechnung_faktorgv&lt;/div&gt;&lt;div&gt;hochrechnung_hochrechnungkfz&lt;/div&gt;&lt;div&gt;hochrechnung_hochrechnungsv&lt;/div&gt;&lt;div&gt;hochrechnung_hochrechnunggv&lt;br&gt;querungsverkehr_knotenarm&lt;/div&gt;&lt;div&gt;querungsverkehr_richtung&lt;/div&gt;&lt;div&gt;laengsverkehr_knotenarm&lt;/div&gt;&lt;div&gt;laengsverkehr_richtung&lt;/div&gt;&lt;div&gt;laengsverkehr_strassenseite&lt;/div&gt;&lt;div&gt;verkehrsbeziehung_von&lt;/div&gt;&lt;div&gt;verkehrsbeziehung_nach&lt;/div&gt;&lt;div&gt;verkehrsbeziehung_fahrbewegungkreisverkehr&lt;/div&gt;&lt;div&gt;verkehrsbeziehung_strassenseite&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="efeF_H4L_HtGoBBRh3R4-10" vertex="1">
-          <mxGeometry x="10" y="33" width="270" height="420" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="efeF_H4L_HtGoBBRh3R4-14" target="efeF_H4L_HtGoBBRh3R4-10" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-560" y="320" as="sourcePoint" />
-            <Array as="points">
-              <mxPoint x="-660" y="420" />
-              <mxPoint x="-855" y="420" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-14" value="Verkehrsbeziehung" style="swimlane;whiteSpace=wrap;html=1;startSize=23;" parent="1" vertex="1">
-          <mxGeometry x="-760" y="240" width="200" height="161" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-15" value="*id&lt;div&gt;knotenarm&lt;br&gt;&lt;div&gt;isKreuzung&lt;br&gt;von&lt;br&gt;nach&lt;/div&gt;&lt;div&gt;strassenseite&lt;/div&gt;&lt;div&gt;hinein&lt;/div&gt;&lt;div&gt;heraus&lt;/div&gt;&lt;div&gt;vorbei&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="efeF_H4L_HtGoBBRh3R4-14" vertex="1">
-          <mxGeometry x="12" y="21" width="90" height="140" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-16" value="&lt;span style=&quot;background-color: transparent;&quot;&gt;Hochrechnung&lt;/span&gt;" style="swimlane;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-595" y="97" width="200" height="125" as="geometry">
-            <mxRectangle x="-480" y="360" width="120" height="30" as="alternateBounds" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-17" value="matrix&lt;div&gt;kfz&lt;/div&gt;&lt;div&gt;sv&lt;/div&gt;&lt;div&gt;gv&lt;/div&gt;&lt;div&gt;active&lt;/div&gt;&lt;div&gt;defaultFaktor&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="efeF_H4L_HtGoBBRh3R4-16" vertex="1">
-          <mxGeometry x="10" y="25" width="90" height="100" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-22" value="1..8" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-840" y="-120" width="40" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-23" value="1..64" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-665" y="210" width="50" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-24" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-440" y="-60" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-25" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-665" y="401" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="efeF_H4L_HtGoBBRh3R4-26" value="1..n" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-860" y="440" width="40" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="JL8cYSHzDhx7qziYkuPt-3" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-675" y="-290" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="JL8cYSHzDhx7qziYkuPt-4" value="0..n" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-635" y="-290" width="40" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="-IrA9vv3F8_FEnl5rA1k-1" value="Querungsverkehr" style="swimlane;whiteSpace=wrap;html=1;startSize=23;" parent="1" vertex="1">
-          <mxGeometry x="-1030" y="240" width="200" height="90" as="geometry" />
-        </mxCell>
-        <mxCell id="-IrA9vv3F8_FEnl5rA1k-2" value="*id&lt;div&gt;knotenarm&lt;br&gt;&lt;div&gt;richtung&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="-IrA9vv3F8_FEnl5rA1k-1" vertex="1">
-          <mxGeometry x="12" y="26" width="80" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="-IrA9vv3F8_FEnl5rA1k-3" value="Laengsverkehr" style="swimlane;whiteSpace=wrap;html=1;startSize=23;" parent="1" vertex="1">
-          <mxGeometry x="-1290" y="240" width="200" height="100" as="geometry" />
-        </mxCell>
-        <mxCell id="-IrA9vv3F8_FEnl5rA1k-4" value="*id&lt;div&gt;knotenarm&lt;br&gt;richtung&lt;br&gt;strassenseite&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="-IrA9vv3F8_FEnl5rA1k-3" vertex="1">
-          <mxGeometry x="12" y="24" width="90" height="70" as="geometry" />
-        </mxCell>
-        <mxCell id="-IrA9vv3F8_FEnl5rA1k-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" target="-IrA9vv3F8_FEnl5rA1k-1" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="-492" y="20" />
-              <mxPoint x="-930" y="20" />
-            </Array>
-            <mxPoint x="-492" y="-60" as="sourcePoint" />
-            <mxPoint x="-712" y="240" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="-IrA9vv3F8_FEnl5rA1k-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" parent="1" source="efeF_H4L_HtGoBBRh3R4-8" target="efeF_H4L_HtGoBBRh3R4-1" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-840" y="-30" as="sourcePoint" />
-            <mxPoint x="-590" y="-150" as="targetPoint" />
-            <Array as="points">
-              <mxPoint x="-640" y="-93" />
-              <mxPoint x="-640" y="-192" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="JL8cYSHzDhx7qziYkuPt-5" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-620" y="-195" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="-IrA9vv3F8_FEnl5rA1k-9" value="1..16" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-933" y="210" width="50" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="-IrA9vv3F8_FEnl5rA1k-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" target="-IrA9vv3F8_FEnl5rA1k-3" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="-550" />
-              <mxPoint x="-1190" />
-            </Array>
-            <mxPoint x="-550" y="-60" as="sourcePoint" />
-            <mxPoint x="-988" y="240" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="-IrA9vv3F8_FEnl5rA1k-11" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-550" y="-60" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="-IrA9vv3F8_FEnl5rA1k-12" value="1..32" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-1190" y="210" width="50" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="7Td1dPgfhqHqr5bzlvNa-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="-IrA9vv3F8_FEnl5rA1k-1" target="efeF_H4L_HtGoBBRh3R4-10" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-650" y="411" as="sourcePoint" />
-            <Array as="points">
-              <mxPoint x="-930" y="430" />
-              <mxPoint x="-920" y="430" />
-            </Array>
-            <mxPoint x="-845" y="480" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="7Td1dPgfhqHqr5bzlvNa-2" value="1..n" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-923" y="440" width="40" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="7Td1dPgfhqHqr5bzlvNa-3" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-933" y="330" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="7Td1dPgfhqHqr5bzlvNa-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="-IrA9vv3F8_FEnl5rA1k-3" target="efeF_H4L_HtGoBBRh3R4-10" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-920" y="340" as="sourcePoint" />
-            <Array as="points">
-              <mxPoint x="-1190" y="390" />
-              <mxPoint x="-985" y="390" />
-            </Array>
-            <mxPoint x="-910" y="480" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="7Td1dPgfhqHqr5bzlvNa-5" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-1190" y="340" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="7Td1dPgfhqHqr5bzlvNa-6" value="1..n" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-990" y="440" width="40" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="hIrqshraJvK5ls68Vozl-2" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="efeF_H4L_HtGoBBRh3R4-14">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="-710" y="271" as="sourcePoint" />
-            <mxPoint x="-595" y="190.5" as="targetPoint" />
-            <Array as="points">
-              <mxPoint x="-710" y="191" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="hIrqshraJvK5ls68Vozl-3" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="-IrA9vv3F8_FEnl5rA1k-1" target="efeF_H4L_HtGoBBRh3R4-16">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="-737" y="240" as="sourcePoint" />
-            <mxPoint x="-622" y="160" as="targetPoint" />
-            <Array as="points">
-              <mxPoint x="-980" y="160" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="hIrqshraJvK5ls68Vozl-4" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="-IrA9vv3F8_FEnl5rA1k-3">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="-1240" y="212" as="sourcePoint" />
-            <mxPoint x="-595" y="131.5" as="targetPoint" />
-            <Array as="points">
-              <mxPoint x="-1240" y="132" />
-              <mxPoint x="-910" y="132" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="hIrqshraJvK5ls68Vozl-7" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="-1270" y="210" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="hIrqshraJvK5ls68Vozl-8" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="-1010" y="210" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="hIrqshraJvK5ls68Vozl-9" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="-740" y="210" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="hIrqshraJvK5ls68Vozl-11" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="-625" y="187" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="hIrqshraJvK5ls68Vozl-13" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="-625" y="155" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="hIrqshraJvK5ls68Vozl-14" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="-625" y="128" width="30" height="30" as="geometry" />
-        </mxCell>
+        <mxCell id="zst-zhl" style="endArrow=none;strokeColor=#555555;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="350" y="180" as="sourcePoint" /><mxPoint x="470" y="180" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="zhl-arm" style="endArrow=none;strokeColor=#555555;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="890" y="145" as="sourcePoint" /><mxPoint x="1020" y="145" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="zhl-pkw" style="endArrow=none;strokeColor=#555555;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="890" y="245" as="sourcePoint" /><Array as="points"><mxPoint x="960" y="245" /><mxPoint x="960" y="275" /><mxPoint x="1510" y="275" /></Array><mxPoint x="1510" y="260" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="zhl-bewegung" style="endArrow=none;strokeColor=#555555;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="890" y="370" as="sourcePoint" /><mxPoint x="1020" y="370" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="bewegung-faktor" style="endArrow=none;strokeColor=#555555;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1280" y="370" as="sourcePoint" /><mxPoint x="1370" y="370" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="bewegung-laengs" style="endArrow=none;strokeColor=#555555;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1120" y="425" as="sourcePoint" /><Array as="points"><mxPoint x="1120" y="580" /><mxPoint x="200" y="580" /></Array><mxPoint x="200" y="650" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="bewegung-quer" style="endArrow=none;strokeColor=#555555;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1150" y="425" as="sourcePoint" /><Array as="points"><mxPoint x="1150" y="590" /><mxPoint x="500" y="590" /></Array><mxPoint x="500" y="650" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="bewegung-verkehr" style="endArrow=none;strokeColor=#555555;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1180" y="425" as="sourcePoint" /><Array as="points"><mxPoint x="1180" y="600" /><mxPoint x="800" y="600" /></Array><mxPoint x="800" y="650" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="interval-zhl" style="endArrow=open;endFill=0;dashed=1;strokeColor=#555555;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1080" y="620" as="sourcePoint" /><Array as="points"><mxPoint x="1080" y="555" /><mxPoint x="750" y="555" /></Array><mxPoint x="750" y="540" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="interval-bewegung" style="endArrow=open;endFill=0;dashed=1;strokeColor=#555555;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1350" y="700" as="sourcePoint" /><Array as="points"><mxPoint x="1410" y="700" /><mxPoint x="1410" y="470" /><mxPoint x="1250" y="470" /></Array><mxPoint x="1250" y="425" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="interval-hoch" style="endArrow=none;strokeColor=#555555;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1350" y="770" as="sourcePoint" /><mxPoint x="1450" y="770" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="zst" value="Zählstelle «Elasticsearch»" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#eaf3ff;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="60" y="80" width="290" height="270" as="geometry" /></mxCell>
+        <mxCell id="zst-body" value="id, nummer&#xa;stadtbezirk, stadtbezirkNummer&#xa;kommentar, punkt&#xa;letzteZaehlungMonatNummer&#xa;letzteZaehlungMonat, letzteZaehlungJahr&#xa;grundLetzteZaehlung&#xa;suchwoerter[], customSuchwoerter[]&#xa;sichtbarDatenportal&#xa;zaehlungen[]" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="zst" vertex="1"><mxGeometry x="0" y="28" width="290" height="240" as="geometry" /></mxCell>
+        <mxCell id="zhl" value="Zählung «eingebettet in Zählstelle»" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#eaf3ff;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="470" y="80" width="420" height="460" as="geometry" /></mxCell>
+        <mxCell id="zhl-body" value="id, datum, jahr, monat, jahreszeit&#xa;zaehlart, punkt, tagesTyp&#xa;projektNummer, projektName, kreuzungsname&#xa;sonderzaehlung, kreisverkehr&#xa;kategorien[], status, zaehldauer, zaehlIntervall&#xa;zaehlsituation, zaehlsituationErweitert&#xa;wetter, quelle, kommentar, schulZeiten&#xa;suchwoerter[], customSuchwoerter[], geographie[]&#xa;dienstleisterkennung&#xa;unreadMessagesMobilitaetsreferat&#xa;unreadMessagesDienstleister&#xa;pkwEinheit&#xa;knotenarme[]&#xa;verkehrsbeziehungen[]&#xa;laengsverkehr[], querungsverkehr[]" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="zhl" vertex="1"><mxGeometry x="0" y="28" width="420" height="430" as="geometry" /></mxCell>
+        <mxCell id="arm" value="Knotenarm «eingebettet»" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#eaf3ff;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="1020" y="80" width="260" height="125" as="geometry" /></mxCell>
+        <mxCell id="arm-body" value="nummer&#xa;Strassenname&#xa;filename" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="arm" vertex="1"><mxGeometry x="0" y="28" width="260" height="95" as="geometry" /></mxCell>
+        <mxCell id="pkw" value="PKW-Einheit «eingebettet»" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#eaf3ff;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="1370" y="80" width="285" height="180" as="geometry" /></mxCell>
+        <mxCell id="pkw-body" value="pkw, lkw, lastzuege, busse&#xa;kraftraeder, fahrradfahrer&#xa;fussgaenger" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="pkw" vertex="1"><mxGeometry x="0" y="28" width="285" height="150" as="geometry" /></mxCell>
+        <mxCell id="bewegung" value="Bewegungsbeziehung" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#eaf3ff;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="1020" y="300" width="260" height="125" as="geometry" /></mxCell>
+        <mxCell id="bewegung-body" value="«abstrakt»&#xa;id, hochrechnungsfaktor&#xa;Untertypen siehe unten" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="bewegung" vertex="1"><mxGeometry x="0" y="28" width="260" height="95" as="geometry" /></mxCell>
+        <mxCell id="faktor" value="Hochrechnungsfaktor" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#eaf3ff;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="1370" y="300" width="285" height="150" as="geometry" /></mxCell>
+        <mxCell id="faktor-body" value="matrix&#xa;kfz, sv, gv&#xa;active" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="faktor" vertex="1"><mxGeometry x="0" y="28" width="285" height="120" as="geometry" /></mxCell>
+        <mxCell id="laengs" value="Längsverkehr" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#eaf3ff;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="70" y="650" width="260" height="170" as="geometry" /></mxCell>
+        <mxCell id="laengs-body" value="id, hochrechnungsfaktor&#xa;knotenarm&#xa;richtung&#xa;strassenseite" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="laengs" vertex="1"><mxGeometry x="0" y="28" width="260" height="140" as="geometry" /></mxCell>
+        <mxCell id="quer" value="Querungsverkehr" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#eaf3ff;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="370" y="650" width="260" height="170" as="geometry" /></mxCell>
+        <mxCell id="quer-body" value="id, hochrechnungsfaktor&#xa;knotenarm&#xa;richtung" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="quer" vertex="1"><mxGeometry x="0" y="28" width="260" height="140" as="geometry" /></mxCell>
+        <mxCell id="verkehr" value="Verkehrsbeziehung" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#eaf3ff;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="670" y="650" width="260" height="210" as="geometry" /></mxCell>
+        <mxCell id="verkehr-body" value="id, hochrechnungsfaktor&#xa;isKreuzung, von, nach&#xa;knotenarm, hinein, heraus, vorbei&#xa;strassenseite&#xa;Knoten-Kanten-Attribute" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="verkehr" vertex="1"><mxGeometry x="0" y="28" width="260" height="180" as="geometry" /></mxCell>
+        <mxCell id="interval" value="Zeitintervall «PostgreSQL»" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#eaf7ed;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="1030" y="620" width="320" height="400" as="geometry" /></mxCell>
+        <mxCell id="interval-body" value="id, zaehlungId&#xa;bewegungsbeziehungId (optional)&#xa;startUhrzeit, endeUhrzeit&#xa;sortingIndex, type&#xa;pkw, lkw, lastzuege, busse&#xa;kraftraeder, fahrradfahrer, fussgaenger&#xa;hochrechnung «eingebettet»&#xa;verkehrsbeziehung «eingebettet»&#xa;laengsverkehr «eingebettet»&#xa;querungsverkehr «eingebettet»&#xa;createdTime, version" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="interval" vertex="1"><mxGeometry x="0" y="28" width="320" height="370" as="geometry" /></mxCell>
+        <mxCell id="hoch" value="Hochrechnung «eingebettet»" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#eaf7ed;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="1450" y="620" width="285" height="190" as="geometry" /></mxCell>
+        <mxCell id="hoch-body" value="faktorKfz, faktorSv, faktorGv&#xa;hochrechnungKfz&#xa;hochrechnungSv&#xa;hochrechnungGv&#xa;hochrechnungRad" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="hoch" vertex="1"><mxGeometry x="0" y="28" width="285" height="160" as="geometry" /></mxCell>
+        <mxCell id="card1" value="1        0..*" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="355" y="155" width="110" height="22" as="geometry" /></mxCell>
+        <mxCell id="card2" value="0..*" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="955" y="120" width="60" height="22" as="geometry" /></mxCell>
+        <mxCell id="card3" value="0..*" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="955" y="345" width="60" height="22" as="geometry" /></mxCell>
+        <mxCell id="card4" value="0..1" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="1300" y="345" width="60" height="22" as="geometry" /></mxCell>
+        <mxCell id="types-label" value="Untertypen" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="945" y="560" width="100" height="22" as="geometry" /></mxCell>
+        <mxCell id="id-label" value="zaehlungId" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="800" y="530" width="120" height="22" as="geometry" /></mxCell>
+        <mxCell id="beziehung-label" value="bewegungsbeziehungId" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="1280" y="480" width="190" height="22" as="geometry" /></mxCell>
+        <mxCell id="note" value="Blau: Elasticsearch-Dokument / eingebettete Objekte. Grün: PostgreSQL-Entität / eingebettete Werte.&#xa;Gestrichelt: logische ID-Zuordnung zwischen Speichern, kein relationaler Fremdschlüssel.&#xa;Zeitintervall enthält zusätzlich eingebettete Bewegungsdaten; bewegungsbeziehungId kann fehlen." style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="70" y="955" width="900" height="90" as="geometry" /></mxCell>
       </root>
     </mxGraphModel>
   </diagram>

@@ -1,0 +1,21 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Übergreifendes Datenmodell" id="datenmodell-uebergreifend">
+    <mxGraphModel dx="1400" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="edge-zaehl" style="endArrow=open;endFill=0;dashed=1;strokeColor=#555555;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="580" y="250" as="sourcePoint" /><Array as="points"><mxPoint x="580" y="305" /><mxPoint x="295" y="305" /></Array><mxPoint x="295" y="390" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="edge-mess" style="endArrow=open;endFill=0;dashed=1;strokeColor=#555555;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="740" y="250" as="sourcePoint" /><Array as="points"><mxPoint x="740" y="305" /><mxPoint x="1105" y="305" /></Array><mxPoint x="1105" y="390" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="mapping" value="Stadtbezirk-Mapping «Konfiguration»" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#f1edff;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="460" y="80" width="400" height="170" as="geometry" /></mxCell>
+        <mxCell id="mapping-body" value="nummer → bezeichnung&#xa;dave.stadtbezirk-mapping-config-url&#xa;Standard: config/stadtbezirke.properties&#xa;StadtbezirkMapper.bezeichnungOf(nummer)" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="mapping" vertex="1"><mxGeometry x="0" y="28" width="400" height="140" as="geometry" /></mxCell>
+        <mxCell id="zaehlstelle" value="Zählstelle «Elasticsearch»" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#eaf3ff;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="120" y="390" width="350" height="120" as="geometry" /></mxCell>
+        <mxCell id="zaehlstelle-body" value="id&#xa;stadtbezirkNummer: Integer&#xa;stadtbezirk: String (Bezeichnung)" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="zaehlstelle" vertex="1"><mxGeometry x="0" y="28" width="350" height="90" as="geometry" /></mxCell>
+        <mxCell id="messstelle" value="Messstelle «Elasticsearch»" style="swimlane;startSize=28;horizontal=1;html=0;whiteSpace=wrap;fillColor=#eaf3ff;swimlaneFillColor=#ffffff;strokeColor=#555555;fontFamily=Verdana;fontSize=14;fontStyle=1;" parent="1" vertex="1"><mxGeometry x="930" y="390" width="350" height="120" as="geometry" /></mxCell>
+        <mxCell id="messstelle-body" value="id, mstId&#xa;stadtbezirkNummer: Integer&#xa;Bezeichnung wird für DTOs aufgelöst" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=13;" parent="messstelle" vertex="1"><mxGeometry x="0" y="28" width="350" height="90" as="geometry" /></mxCell>
+        <mxCell id="left-label" value="Nummer → Bezeichnung" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="340" y="280" width="210" height="24" as="geometry" /></mxCell>
+        <mxCell id="right-label" value="Nummer → Bezeichnung im DTO" style="text;html=0;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="785" y="280" width="270" height="24" as="geometry" /></mxCell>
+        <mxCell id="note" value="Gestrichelte Linien: Zuordnung über Werte, keine Datenbank-Fremdschlüssel.&#xa;Im sprint-Backend existiert keine Stadtbezirkviertel-Entität." style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="120" y="575" width="1160" height="55" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
