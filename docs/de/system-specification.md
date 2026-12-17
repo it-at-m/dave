@@ -339,7 +339,7 @@ Bei einer Neuanlage wird eine Informationsmail versendet. Bei einer Aktualisieru
 Der periodische Lauf prüft für alle beauftragten Zählungen, ob bereits das Datum der Zählung eingetreten ist.
 Entspricht das aktuelle Datum dem Zähldatum, wird der Zählungsstatus auf den Wert Durchführung gesetzt und eine Benachrichtigung per Mail versendet.
 
-![Laufzeitdiagramm Cronjob Anlegen Aktualisieren Messstellen](../img/DAVe_Laufzeitdiagramm_Zaehlstelle_Cron_Aktualisierung_Status_bei_erreichen_Beauftragungsdatum.drawio.png)
+![Laufzeitdiagramm Cronjob zum Aktualisieren des Zählungsstatus bei beauftragten Zählungen](../img/DAVe_Laufzeitdiagramm_Zaehlstelle_Cron_Aktualisierung_Status_bei_erreichen_Beauftragungsdatum.drawio.png)
 
 ## Auswertung der Zählung einer Zählstelle
 

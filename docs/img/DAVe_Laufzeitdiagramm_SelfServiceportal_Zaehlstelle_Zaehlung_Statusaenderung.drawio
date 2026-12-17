@@ -1,207 +1,77 @@
-<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.5 Chrome/134.0.6998.205 Electron/35.3.0 Safari/537.36" version="27.0.5">
-  <diagram name="Seite-1" id="bGcENvx-rqWKhTurmv1m">
-    <mxGraphModel dx="1054" dy="628" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+<mxfile host="app.diagrams.net">
+  <diagram name="Zählung abschließen" id="zaehlung-statusaenderung">
+    <mxGraphModel dx="1960" dy="1720" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1960" pageHeight="1720" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-2" value="API-Gateway" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;rounded=1;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="1" vertex="1">
-          <mxGeometry x="389" y="80" width="100" height="880" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-3" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="ue7t5pKXN6XHKBtUqyQd-2" vertex="1">
-          <mxGeometry x="45" y="111" width="10" height="669" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-148" value="" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" parent="ue7t5pKXN6XHKBtUqyQd-2" vertex="1">
-          <mxGeometry x="35" y="850" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="tWYZWJ1TWI988hAaF3aB-16" value="Zählung Id" style="html=1;verticalAlign=bottom;endArrow=block;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;exitX=0.925;exitY=0.55;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;" parent="ue7t5pKXN6XHKBtUqyQd-2" edge="1">
-          <mxGeometry x="-0.0028" relative="1" as="geometry">
-            <mxPoint x="45.000000000000114" y="770" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="-225.75" y="770" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-4" value="Backend" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;rounded=1;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="1" vertex="1">
-          <mxGeometry x="670" y="80" width="100" height="880" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-5" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="ue7t5pKXN6XHKBtUqyQd-4" vertex="1">
-          <mxGeometry x="45" y="152" width="10" height="618" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-149" value="" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" parent="ue7t5pKXN6XHKBtUqyQd-4" vertex="1">
-          <mxGeometry x="35" y="850" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="tWYZWJ1TWI988hAaF3aB-2" value="Je Zeitintervall erstellen eines Sortierindex" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;entryX=1;entryY=0.38;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ue7t5pKXN6XHKBtUqyQd-4" edge="1" target="ue7t5pKXN6XHKBtUqyQd-5">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="55" y="354" as="sourcePoint" />
-            <Array as="points">
-              <mxPoint x="55" y="356" />
-              <mxPoint x="90" y="356" />
-              <mxPoint x="90" y="387" />
-            </Array>
-            <mxPoint x="55" y="384" as="targetPoint" />
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="tWYZWJ1TWI988hAaF3aB-5" value="Summenbildung der einzelnen Zeitblöcke&lt;div&gt;über alle&amp;nbsp;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Fahrbeziehungspermutationen&lt;/span&gt;&lt;/div&gt;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;entryX=0.8;entryY=0.484;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ue7t5pKXN6XHKBtUqyQd-4" edge="1" target="ue7t5pKXN6XHKBtUqyQd-5">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="55" y="420" as="sourcePoint" />
-            <Array as="points">
-              <mxPoint x="55" y="422" />
-              <mxPoint x="90" y="422" />
-              <mxPoint x="90" y="451" />
-            </Array>
-            <mxPoint x="55" y="450" as="targetPoint" />
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="tWYZWJ1TWI988hAaF3aB-6" value="Ermittlung der KI-Tagessummen über alle&lt;div&gt;Fahrbeziehungspermutationen&lt;/div&gt;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;entryX=0.8;entryY=0.613;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ue7t5pKXN6XHKBtUqyQd-4" edge="1" target="ue7t5pKXN6XHKBtUqyQd-5">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="55" y="498" as="sourcePoint" />
-            <Array as="points">
-              <mxPoint x="55" y="500" />
-              <mxPoint x="90" y="500" />
-              <mxPoint x="90" y="531" />
-            </Array>
-            <mxPoint x="55" y="528" as="targetPoint" />
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="tWYZWJ1TWI988hAaF3aB-10" value="Setzen der Fahrzeugkategorien und&lt;div&gt;Fahrzeugklassen in Zählung&lt;/div&gt;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;entryX=0.824;entryY=0.858;entryDx=0;entryDy=0;entryPerimeter=0;" parent="ue7t5pKXN6XHKBtUqyQd-4" edge="1" target="ue7t5pKXN6XHKBtUqyQd-5">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="55" y="650" as="sourcePoint" />
-            <Array as="points">
-              <mxPoint x="55" y="652" />
-              <mxPoint x="90" y="652" />
-              <mxPoint x="90" y="682" />
-            </Array>
-            <mxPoint x="55" y="680" as="targetPoint" />
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-7" value="Relationale&lt;div&gt;Datenbank&lt;/div&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;rounded=1;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="1" vertex="1">
-          <mxGeometry x="950" y="80" width="100" height="880" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-150" value="" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" parent="ue7t5pKXN6XHKBtUqyQd-7" vertex="1">
-          <mxGeometry x="35" y="850" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-137" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="ue7t5pKXN6XHKBtUqyQd-7" vertex="1">
-          <mxGeometry x="45" y="274" width="10" height="56" as="geometry" />
-        </mxCell>
-        <mxCell id="tWYZWJ1TWI988hAaF3aB-9" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="ue7t5pKXN6XHKBtUqyQd-7" vertex="1">
-          <mxGeometry x="45" y="590" width="10" height="56" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-8" value="GUI&lt;div&gt;Self-Service-Portal&lt;/div&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;rounded=1;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="1" vertex="1">
-          <mxGeometry x="110" y="80" width="100" height="880" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-10" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="ue7t5pKXN6XHKBtUqyQd-8" vertex="1">
-          <mxGeometry x="45" y="100" width="10" height="700" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-147" value="" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" parent="ue7t5pKXN6XHKBtUqyQd-8" vertex="1">
-          <mxGeometry x="35" y="850" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="ue7t5pKXN6XHKBtUqyQd-61" value="[Klick auf Abschließen&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;]&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="180" y="156" width="191" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="C24M_OVeLERZAelbrTyf-3" value="Request für Update Zählungsstatus" style="html=1;verticalAlign=bottom;endArrow=block;entryX=0;entryY=0;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;" parent="1" edge="1">
-          <mxGeometry x="0.0037" relative="1" as="geometry">
-            <mxPoint x="165" y="211" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="434" y="211" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="C24M_OVeLERZAelbrTyf-4" value="Request für Update Zählungsstatus" style="html=1;verticalAlign=bottom;endArrow=block;entryX=0;entryY=0;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;" parent="1" edge="1">
-          <mxGeometry x="0.0037" relative="1" as="geometry">
-            <mxPoint x="445" y="240.25" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="714" y="240.25" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="C24M_OVeLERZAelbrTyf-12" value="" style="html=1;verticalAlign=bottom;endArrow=block;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;exitX=0.925;exitY=0.55;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;" parent="1" edge="1">
-          <mxGeometry x="-0.0014" relative="1" as="geometry">
-            <mxPoint x="995.25" y="715" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="725" y="715" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="C24M_OVeLERZAelbrTyf-14" value="NoSQL&lt;div&gt;Datenbank&lt;/div&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;rounded=1;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="1" vertex="1">
-          <mxGeometry x="1229" y="80" width="100" height="880" as="geometry" />
-        </mxCell>
-        <mxCell id="C24M_OVeLERZAelbrTyf-15" value="" style="shape=umlDestroy;whiteSpace=wrap;html=1;strokeWidth=3;targetShapes=umlLifeline;" parent="C24M_OVeLERZAelbrTyf-14" vertex="1">
-          <mxGeometry x="35" y="850" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="C24M_OVeLERZAelbrTyf-18" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="C24M_OVeLERZAelbrTyf-14" vertex="1">
-          <mxGeometry x="45" y="162" width="10" height="50" as="geometry" />
-        </mxCell>
-        <mxCell id="tWYZWJ1TWI988hAaF3aB-11" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fontFamily=Verdana;fontSize=12;align=center;" parent="C24M_OVeLERZAelbrTyf-14" vertex="1">
-          <mxGeometry x="45" y="700" width="10" height="50" as="geometry" />
-        </mxCell>
-        <mxCell id="C24M_OVeLERZAelbrTyf-19" value="Holen der Zählstelle" style="html=1;verticalAlign=bottom;endArrow=block;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;" parent="1" edge="1">
-          <mxGeometry x="0.0037" relative="1" as="geometry">
-            <mxPoint x="725" y="252.25" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="1278.5" y="252" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="C24M_OVeLERZAelbrTyf-20" value="Extrahieren der Zählung aus Zählstelle." style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;entryX=0.6;entryY=0.154;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" target="ue7t5pKXN6XHKBtUqyQd-5">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="726" y="295" as="sourcePoint" />
-            <Array as="points">
-              <mxPoint x="726" y="297" />
-              <mxPoint x="761" y="297" />
-              <mxPoint x="761" y="327" />
-            </Array>
-            <mxPoint x="726" y="325" as="targetPoint" />
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="C24M_OVeLERZAelbrTyf-21" value="Zählstelle" style="html=1;verticalAlign=bottom;endArrow=block;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;exitX=0.925;exitY=0.55;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;" parent="1" edge="1">
-          <mxGeometry x="-0.0014" relative="1" as="geometry">
-            <mxPoint x="1280.25" y="282" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="719.5" y="282" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="C24M_OVeLERZAelbrTyf-13" value="Holen der zuvor persistierten Zeitintervalle" style="html=1;verticalAlign=bottom;endArrow=block;entryX=0;entryY=0;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;" parent="1" edge="1">
-          <mxGeometry x="0.0037" relative="1" as="geometry">
-            <mxPoint x="725" y="364.25" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="994" y="364.25" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="tWYZWJ1TWI988hAaF3aB-7" value="Persistieren der aufbereiteten Zeitintervalle" style="html=1;verticalAlign=bottom;endArrow=block;entryX=0;entryY=0;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=horizontal;" parent="1" edge="1">
-          <mxGeometry x="0.0037" relative="1" as="geometry">
-            <mxPoint x="724" y="683.25" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="993" y="683.25" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="tWYZWJ1TWI988hAaF3aB-8" value="persistierte Zeitintervalle" style="html=1;verticalAlign=bottom;endArrow=block;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;exitX=0.925;exitY=0.55;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;" parent="1" edge="1">
-          <mxGeometry x="-0.0014" relative="1" as="geometry">
-            <mxPoint x="996.25" y="400" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="726" y="400" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="tWYZWJ1TWI988hAaF3aB-12" value="Persistieren der Zählstelle" style="html=1;verticalAlign=bottom;endArrow=block;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;" parent="1" edge="1">
-          <mxGeometry x="0.0037" relative="1" as="geometry">
-            <mxPoint x="723.25" y="790.25" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="1276.75" y="790" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="tWYZWJ1TWI988hAaF3aB-13" value="Zählstelle" style="html=1;verticalAlign=bottom;endArrow=block;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;exitX=0.925;exitY=0.55;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;" parent="1" edge="1">
-          <mxGeometry x="-0.0014" relative="1" as="geometry">
-            <mxPoint x="1280.38" y="820" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="719.63" y="820" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="tWYZWJ1TWI988hAaF3aB-14" value="Zählung Id" style="html=1;verticalAlign=bottom;endArrow=block;labelBackgroundColor=none;fontFamily=Verdana;fontSize=12;edgeStyle=elbowEdgeStyle;elbow=vertical;exitX=0.925;exitY=0.55;exitDx=0;exitDy=0;exitPerimeter=0;dashed=1;" parent="1" edge="1">
-          <mxGeometry x="-0.0028" relative="1" as="geometry">
-            <mxPoint x="710.7500000000001" y="840" as="sourcePoint" />
-            <mxPoint as="offset" />
-            <mxPoint x="440" y="840" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
+        <mxCell id="error" value="opt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;strokeColor=#777777;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="80" y="510" width="1400" height="130" as="geometry" /></mxCell>
+        <mxCell id="ki" value="opt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;strokeColor=#777777;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="600" y="735" width="1060" height="155" as="geometry" /></mxCell>
+        <mxCell id="gui" value="Selfservice-Portal / GUI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="25" y="40" width="190" height="45" as="geometry" /></mxCell>
+        <mxCell id="gateway" value="API-Gateway" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="280" y="40" width="160" height="45" as="geometry" /></mxCell>
+        <mxCell id="backend" value="DAVe-Backend" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="570" y="40" width="160" height="45" as="geometry" /></mxCell>
+        <mxCell id="elastic" value="Elasticsearch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="870" y="40" width="160" height="45" as="geometry" /></mxCell>
+        <mxCell id="postgres" value="PostgreSQL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="1170" y="40" width="160" height="45" as="geometry" /></mxCell>
+        <mxCell id="onnx" value="ONNX-Modell (lokal)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="1460" y="40" width="180" height="45" as="geometry" /></mxCell>
+        <mxCell id="mail" value="Mailserver" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Verdana;fontSize=13;" parent="1" vertex="1"><mxGeometry x="1770" y="40" width="160" height="45" as="geometry" /></mxCell>
+        <mxCell id="life-gui" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="85" as="sourcePoint" /><mxPoint x="120" y="1670" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="life-gateway" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="360" y="85" as="sourcePoint" /><mxPoint x="360" y="1670" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="life-backend" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="85" as="sourcePoint" /><mxPoint x="650" y="1670" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="life-elastic" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="950" y="85" as="sourcePoint" /><mxPoint x="950" y="1670" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="life-postgres" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1250" y="85" as="sourcePoint" /><mxPoint x="1250" y="1670" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="life-onnx" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1550" y="85" as="sourcePoint" /><mxPoint x="1550" y="1670" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="life-mail" style="endArrow=none;dashed=1;dashPattern=4 4;strokeColor=#777777;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1850" y="85" as="sourcePoint" /><mxPoint x="1850" y="1670" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="trigger" value="[Abschließen / Korrigieren; Dateien für relevante Knotenarme vorhanden]" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=none;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="135" y="100" width="600" height="30" as="geometry" /></mxCell>
+        <mxCell id="req1-label" value="POST Zählungs-ID und Status ACCOMPLISHED" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="125" y="130" width="230" height="30" as="geometry" /></mxCell>
+        <mxCell id="req1" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="170" as="sourcePoint" /><mxPoint x="360" y="170" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="req2-label" value="POST /zaehlung/updateStatus" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="365" y="185" width="280" height="25" as="geometry" /></mxCell>
+        <mxCell id="req2" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="360" y="220" as="sourcePoint" /><mxPoint x="650" y="220" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="load-label" value="Zählstelle mit Zählung anhand der Zählungs-ID laden" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="660" y="245" width="280" height="30" as="geometry" /></mxCell>
+        <mxCell id="load" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="285" as="sourcePoint" /><mxPoint x="950" y="285" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="load-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="950" y="320" as="sourcePoint" /><mxPoint x="650" y="320" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="auth" value="Rolle und Berechtigung prüfen; Status ACCOMPLISHED setzen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="665" y="335" width="570" height="30" as="geometry" /></mxCell>
+        <mxCell id="db-load-label" value="Gespeicherte Zeitintervalle der Zählung laden" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="730" y="370" width="440" height="25" as="geometry" /></mxCell>
+        <mxCell id="db-load" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="405" as="sourcePoint" /><mxPoint x="1250" y="405" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="db-load-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1250" y="440" as="sourcePoint" /><mxPoint x="650" y="440" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="count" value="Erwartete Anzahl = Intervalle je Zähldauer × Anzahl Bewegungsbeziehungen; mit Ist-Anzahl vergleichen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="665" y="455" width="860" height="30" as="geometry" /></mxCell>
+        <mxCell id="error-label" value="[erwartete Anzahl ≠ 0 und Anzahl stimmt nicht überein]" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="155" y="515" width="580" height="25" as="geometry" /></mxCell>
+        <mxCell id="error1-label" value="HTTP 400: Intervallanzahl nicht plausibel" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="365" y="540" width="280" height="25" as="geometry" /></mxCell>
+        <mxCell id="error1" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="575" as="sourcePoint" /><mxPoint x="360" y="575" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="error2-label" value="Fehler anzeigen; Vorgang abbrechen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="125" y="580" width="230" height="25" as="geometry" /></mxCell>
+        <mxCell id="error2" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="360" y="615" as="sourcePoint" /><mxPoint x="120" y="615" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="prepare" value="[sonst] Intervalle normalisieren, als Viertelstunden kennzeichnen und Sortierindex setzen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="665" y="655" width="780" height="30" as="geometry" /></mxCell>
+        <mxCell id="sum" value="Summen je Bewegungsbeziehung und Zeitblock bilden" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="665" y="695" width="550" height="30" as="geometry" /></mxCell>
+        <mxCell id="ki-label" value="[Zähldauer ≠ 24 Stunden und passendes Radmodell verfügbar]" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="675" y="740" width="650" height="25" as="geometry" /></mxCell>
+        <mxCell id="ki-request-label" value="Rad-Tagessumme je Bewegungsbeziehung berechnen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="830" y="770" width="540" height="25" as="geometry" /></mxCell>
+        <mxCell id="ki-request" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="805" as="sourcePoint" /><mxPoint x="1550" y="805" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="ki-response-label" value="Vorhersagen oder Fehler" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="970" y="815" width="260" height="25" as="geometry" /></mxCell>
+        <mxCell id="ki-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1550" y="850" as="sourcePoint" /><mxPoint x="650" y="850" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="ki-fallback" value="Fehlendes Modell oder Inferenzfehler: reguläre Aufbereitung ohne KI fortsetzen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="665" y="895" width="730" height="30" as="geometry" /></mxCell>
+        <mxCell id="db-save-label" value="Viertelstunden, Zeitblocksummen und ggf. KI-Intervalle speichern" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="675" y="930" width="550" height="30" as="geometry" /></mxCell>
+        <mxCell id="db-save" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="970" as="sourcePoint" /><mxPoint x="1250" y="970" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="db-save-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1250" y="1005" as="sourcePoint" /><mxPoint x="650" y="1005" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="index-save-label" value="Suchvorschläge und Zählstelle mit neuem Status speichern" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="660" y="1020" width="280" height="35" as="geometry" /></mxCell>
+        <mxCell id="index-save" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="1065" as="sourcePoint" /><mxPoint x="950" y="1065" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="index-save-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="950" y="1100" as="sourcePoint" /><mxPoint x="650" y="1100" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="chat-note" value="Abschluss-Chatnachricht erstellen; Mobilitätsreferat als Empfänger für ungelesene Nachricht markieren" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=left;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="665" y="1110" width="920" height="30" as="geometry" /></mxCell>
+        <mxCell id="unread-label" value="Ungelesen-Markierung in Zählstelle setzen und speichern" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="660" y="1140" width="280" height="35" as="geometry" /></mxCell>
+        <mxCell id="unread" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="1185" as="sourcePoint" /><mxPoint x="950" y="1185" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="unread-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="950" y="1220" as="sourcePoint" /><mxPoint x="650" y="1220" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="chat-save-label" value="Abschluss-Chatnachricht speichern" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="760" y="1230" width="380" height="25" as="geometry" /></mxCell>
+        <mxCell id="chat-save" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="1265" as="sourcePoint" /><mxPoint x="1250" y="1265" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="chat-save-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1250" y="1300" as="sourcePoint" /><mxPoint x="650" y="1300" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="mail-data-label" value="Zählung und Zählstelle für E-Mail laden" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="660" y="1310" width="280" height="30" as="geometry" /></mxCell>
+        <mxCell id="mail-data" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="1350" as="sourcePoint" /><mxPoint x="950" y="1350" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="mail-data-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="950" y="1385" as="sourcePoint" /><mxPoint x="650" y="1385" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="recipients-label" value="E-Mail-Adressen des Mobilitätsreferats laden" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="740" y="1395" width="420" height="25" as="geometry" /></mxCell>
+        <mxCell id="recipients" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="1430" as="sourcePoint" /><mxPoint x="1250" y="1430" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="recipients-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1250" y="1465" as="sourcePoint" /><mxPoint x="650" y="1465" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="mail-label" value="[Empfänger vorhanden] Benachrichtigungs-E-Mail senden" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="980" y="1475" width="540" height="25" as="geometry" /></mxCell>
+        <mxCell id="mail-request" style="endArrow=block;endFill=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="1510" as="sourcePoint" /><mxPoint x="1850" y="1510" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="mail-response" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1850" y="1545" as="sourcePoint" /><mxPoint x="650" y="1545" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="result1-label" value="BackendIdDTO mit Zählungs-ID" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="365" y="1560" width="280" height="25" as="geometry" /></mxCell>
+        <mxCell id="result1" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="650" y="1595" as="sourcePoint" /><mxPoint x="360" y="1595" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="result2-label" value="Erfolg anzeigen" style="text;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;align=center;fontFamily=Verdana;fontSize=12;" parent="1" vertex="1"><mxGeometry x="125" y="1610" width="230" height="25" as="geometry" /></mxCell>
+        <mxCell id="result2" style="endArrow=open;endFill=0;dashed=1;strokeColor=#000000;" parent="1" edge="1"><mxGeometry relative="1" as="geometry"><mxPoint x="360" y="1645" as="sourcePoint" /><mxPoint x="120" y="1645" as="targetPoint" /></mxGeometry></mxCell>
       </root>
     </mxGraphModel>
   </diagram>
